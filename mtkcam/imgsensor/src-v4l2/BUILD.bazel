@@ -21,9 +21,9 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/mtkcam:public_headers",
-        "//vendor/mediatek/kernel_modules/mtkcam/imgsensor:public_headers",
-        "//vendor/mediatek/kernel_modules/mtkcam:kbuild_makefiles",
+        "//vendor/volla/modules-mediatek/mtkcam:public_headers",
+        "//vendor/volla/modules-mediatek/mtkcam/imgsensor:public_headers",
+        "//vendor/volla/modules-mediatek/mtkcam:kbuild_makefiles",
     ],
     outs = [
         "imgsensor-glue/imgsensor-glue.ko",

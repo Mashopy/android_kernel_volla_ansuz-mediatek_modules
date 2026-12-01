@@ -33,12 +33,12 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) +[
-        "//vendor/mediatek/kernel_modules/mtkcam/imgsys:public_headers",
+        "//vendor/volla/modules-mediatek/mtkcam/imgsys:public_headers",
     ],
 
    # deps = [
-   #     "//vendor/mediatek/kernel_modules/mtkcam/imgsys:imgsys",
-   #      "//vendor/mediatek/kernel_modules/mtkcam/mtk-ipesys-me:mtk-ipesys-me",
+   #     "//vendor/volla/modules-mediatek/mtkcam/imgsys:imgsys",
+   #      "//vendor/volla/modules-mediatek/mtkcam/mtk-ipesys-me:mtk-ipesys-me",
    # ],
 
     outs = mgk_hcp_outs,

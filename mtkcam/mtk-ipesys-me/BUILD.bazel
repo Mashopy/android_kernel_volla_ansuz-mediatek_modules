@@ -30,10 +30,10 @@ define_mgk_ko(
     srcs = glob([
         "**",
     ]) + [
-        "//vendor/mediatek/kernel_modules/mtkcam/mtk-hcp:public_headers",
-        "//vendor/mediatek/kernel_modules/mtkcam/imgsys:public_headers",
-#        "//vendor/mediatek/kernel_modules/mtkcam/mtk-hcp:kbuild_makefiles",
-#        "//vendor/mediatek/kernel_modules/mtkcam/imgsys:kbuild_makefiles",
+        "//vendor/volla/modules-mediatek/mtkcam/mtk-hcp:public_headers",
+        "//vendor/volla/modules-mediatek/mtkcam/imgsys:public_headers",
+#        "//vendor/volla/modules-mediatek/mtkcam/mtk-hcp:kbuild_makefiles",
+#        "//vendor/volla/modules-mediatek/mtkcam/imgsys:kbuild_makefiles",
     ],
 
 
