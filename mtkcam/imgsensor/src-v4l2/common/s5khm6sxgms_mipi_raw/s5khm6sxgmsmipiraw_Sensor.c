@@ -33,14 +33,14 @@ static int s5khm6sxgms_sensor_init(struct subdrv_ctx *ctx);
 static int open(struct subdrv_ctx *ctx);
 
 //drv add by lipengpeng 20240603 start 
-//#include "../../../../../../../../kernel/kernel_device_modules-6.1/drivers/misc/mediatek/prize/gms_adc/adc_detect_gms.h"
-//#include "../../../../../../kernel/kernel_device_modules-6.1/drivers/misc/mediatek/prize/gms_adc/adc_detect_gms.h"
+//#include "../../../../../../modules/drivers/misc/mediatek/prize/gms_adc/adc_detect_gms.h"
+//#include "../../../../../../modules/drivers/misc/mediatek/prize/gms_adc/adc_detect_gms.h"
 //drv add by lipengpeng 20240603 end 
 
 //drv add by lipengpeng 20240603 start 
-//#include "../../../../../../../../kernel/kernel_device_modules-6.1/drivers/misc/mediatek/prize/gms_adc/adc_detect_gms.h"
+//#include "../../../../../../modules/drivers/misc/mediatek/prize/gms_adc/adc_detect_gms.h"
 #if IS_ENABLED(CONFIG_DRV_ADC_GMS_DETECT)
-#include "../../../../../../kernel/kernel_device_modules-6.1/drivers/misc/mediatek/pri/gms_adc/adc_detect_gms.h"
+#include "../../../../../../modules/drivers/misc/mediatek/pri/gms_adc/adc_detect_gms.h"
 #endif
 //drv add by lipengpeng 20240603 end 
 

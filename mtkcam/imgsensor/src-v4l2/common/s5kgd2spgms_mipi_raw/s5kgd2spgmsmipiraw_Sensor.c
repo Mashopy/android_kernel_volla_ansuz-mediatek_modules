@@ -34,8 +34,8 @@ static int open(struct subdrv_ctx *ctx);
 //static int s5kgd2spgms_set_ctrl_locker(struct subdrv_ctx *ctx, u32 cid, bool *is_lock);
 
 //drv add by lipengpeng 20240603 start 
-//#include "../../../../../../../../kernel/kernel_device_modules-6.1/drivers/misc/mediatek/prize/gms_adc/adc_detect_gms.h"
-#include "../../../../../../kernel/kernel_device_modules-6.1/drivers/misc/mediatek/pri/gms_adc/adc_detect_gms.h"
+//#include "../../../../../../modules/drivers/misc/mediatek/prize/gms_adc/adc_detect_gms.h"
+#include "../../../../../../modules/drivers/misc/mediatek/pri/gms_adc/adc_detect_gms.h"
 //drv add by lipengpeng 20240603 end 
 
 /* STRUCT */
